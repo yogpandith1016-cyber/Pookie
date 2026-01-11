@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pookie</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <h1>🧸 Pookie</h1>
+    <p class="subtitle">A shared space for everyday us</p>
+
+    <div class="card">
+      <h2>Today</h2>
+      <ul>
+        <li>🏠 Check chores</li>
+        <li>🌱 Care for yourself</li>
+        <li>❤️ Plan gentle connection</li>
+      </ul>
+    </div>
+
+    <div class="nav">
+      <button onclick="openSection('chores')">Chores</button>
+      <button onclick="openSection('habits')">Habits</button>
+      <button onclick="openSection('dates')">Dates</button>
+      <button onclick="openSection('summary')">Summary</button>
+    </div>
+
+    <div id="content"></div>
+  </div>
+
+<script src="app.js"></script>
+</body>
+</html>
